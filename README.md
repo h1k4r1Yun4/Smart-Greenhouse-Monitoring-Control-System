@@ -1,5 +1,14 @@
 # Smart Greenhouse — Dual-Zone IoT Monitoring, Automation & AI Platform
 
+![TypeScript](https://img.shields.io/badge/TypeScript-5.6-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-Express%205-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![ESP32 / ESP8266](https://img.shields.io/badge/Firmware-ESP32%20%26%20ESP8266%20(C%2B%2B)-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MQTT](https://img.shields.io/badge/MQTT-HiveMQ%20TLS-660066?style=flat-square&logo=eclipse-mosquitto&logoColor=white)
+![Gemini AI](https://img.shields.io/badge/AI-Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
+
 An end-to-end, dual-zone IoT Smart Greenhouse platform combining **ESP8266** sensor nodes, an **ESP32** central gateway, **HiveMQ** MQTT over TLS, a **Node.js + PostgreSQL** backend, a **React + TypeScript** web dashboard, **Telegram** alert notifications, and a **Google Gemini AI** agronomic assistant.
 
 ---

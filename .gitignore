@@ -1,0 +1,19 @@
+# Dependencies
+**/node_modules/
+
+# Build outputs
+**/dist/
+**/.dist/
+**/.pio/
+
+# Environment & runtime secrets
+**/.env
+**/.env.*
+!**/.env.example
+**/.telegram-chats.json
+
+# Logs & OS/Editor files
+**/*.log
+.DS_Store
+Thumbs.db
+.vscode/
